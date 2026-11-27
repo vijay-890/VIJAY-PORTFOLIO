@@ -4,27 +4,30 @@ A responsive, single-page portfolio showcasing Vijay's web development projects,
 
 ## About
 
-Based in Coimbatore, India. Vijay holds a Bachelor of Commerce in Corporate Secretaryship and Computer Applications from Bharathiyar University (2022–2025), and has 3 months of MERN stack training.
+Based in Coimbatore, India. Vijay holds a Bachelor of Commerce in Corporate Secretaryship and Computer Applications from Bharathiar University (2021–2025), and has 3 months of MERN stack training.
 
-## Featured projects
+## Current public projects
 
-- **SmartFit Pro** — Static smartwatch storefront concept with product details and preorder sections, built with HTML and CSS.
-- **QuickFix Marketplace** — Service marketplace with customer, provider, and admin workflows, job requests, chat, and real-time notifications. Built with React, Node.js, Express, MongoDB, and Socket.IO.
-- **Aadvik Boutique** — Responsive boutique storefront with dynamic product rendering and collection search, built with HTML, CSS, and JavaScript.
-- **ShopHub E-Commerce** — Online store with product search, shopping cart, wishlist, reviews, and order management, built with HTML, CSS, JavaScript, Node.js, Express, and MongoDB.
+- **QuickFix Marketplace** — MERN service marketplace with customer, provider, and administrator workflows, job requests, real-time chat, notifications, reviews, and protected API routes.
+  [Live demo](https://quickfix-marketplace-85a9.onrender.com/) · [GitHub](https://github.com/vijay-890/quickfix-marketplace)
 
-## More from GitHub
+- **ChefTrack Pro** — MERN recipe-learning app with authentication, recipe progress, language switching, and reviews.
+  [GitHub](https://github.com/vijay-890/cheftrack-pro)
 
-- **ChefTrack Pro** — Recipe-learning app with recipes, progress, reviews, and Tamil/English language switching; React, Express, and MongoDB.
-- **Navigation Landing Page** — Web design course landing-page exercise with navigation, search, and login-panel UI; HTML, CSS, and JavaScript.
-- **HTML Fundamentals Practice** — Practice with page structure, images, lists, forms, links, and expandable content.
-- **JavaScript Calculator** — Beginner calculator for the four basic arithmetic operations.
-- **jQuery Effects Practice** — Small examples of hide/show, fade, toggle, and slide effects.
-- **Login & Sign-up UI** — Front-end flip-panel demo; it does not authenticate users or store account data.
-- **User Management API** — Express routes to list, view, add, and delete sample users; data is held in memory.
-- **Express Learning API** — Express 5 practice API with status and sample student endpoints.
+- **ShopHub E-Commerce** — Full-stack e-commerce storefront and REST API with product search, cart, wishlist, reviews, and order management.
+  [GitHub](https://github.com/vijay-890/shophub-ecommerce)
 
-The portfolio has 12 project cards. Each card links to its source repository. Browse [all GitHub repositories](https://github.com/vijay-890?tab=repositories).
+- **Aadvik Boutique** — Responsive static saree storefront with product filtering, browser-local cart functionality, and visual checkout.
+  [GitHub](https://github.com/vijay-890/aadvik-boutique-website)
+
+- **SmartFit Pro** — Responsive smartwatch storefront concept with product sections, specifications, and front-end forms.
+  [Live demo](https://smart-fit-pro-project.vercel.app/) · [GitHub](https://github.com/vijay-890/Smart-fit-Pro-Project)
+
+## Portfolio
+
+This portfolio is a responsive, single-page showcase with project cards, skills, education, contact details, Three.js animation, and GSAP effects.
+
+Browse [all public repositories](https://github.com/vijay-890?tab=repositories).
 
 ## Portfolio features
 
